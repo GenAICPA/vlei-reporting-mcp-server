@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vlei-reporting-mcp-server"
+version = "0.1.0"
+description = "Model Context Protocol (MCP) server for the GLEIF VLEI Reporting API"
+authors = [
+    { name = "GenAICPA", email = "contact@genacpa.com" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+keywords = ["mcp", "gleif", "vlei", "reporting", "api", "server"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers"
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["vlei_reporting_mcp"]
