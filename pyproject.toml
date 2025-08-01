@@ -18,5 +18,8 @@ classifiers = [
     "Intended Audience :: Developers"
 ]
 
+[project.optional-dependencies]
+development = ["pytest", "httpx"]
+
 [tool.hatch.build.targets.wheel]
 packages = ["vlei_reporting_mcp"]

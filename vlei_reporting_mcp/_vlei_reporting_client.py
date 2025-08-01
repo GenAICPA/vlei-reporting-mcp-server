@@ -3,7 +3,7 @@
 import httpx
 from typing import Dict, Any, Optional
 
-VLEI_REPORTING_BASE_URL = "https://test.gleif.org/vlei-reporting/api/v1"  # Placeholder
+VLEI_REPORTING_BASE_URL = "https://api.apixplatform.com/vlei-reporting/1.0"
 
 def _build_url(base_url: str, endpoint: str) -> str:
     """Construct a full URL from a base and an endpoint."""
